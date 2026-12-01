@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Read(./credentials.json)",
+      "Read(./credentials/**)",
+      "Bash(cat *.env*)",
+      "Bash(less *.env*)",
+      "Bash(more *.env*)",
+      "Bash(head *.env*)",
+      "Bash(tail *.env*)",
+      "Bash(grep *.env*)",
+      "Bash(sed *.env*)",
+      "Bash(awk *.env*)",
+      "Bash(source *.env*)",
+      "Bash(type *.env*)",
+      "Bash(cp *.env*)",
+      "Bash(base64 *.env*)",
+      "Bash(xxd *.env*)",
+      "Bash(od *.env*)",
+      "PowerShell(Get-Content *.env*)",
+      "PowerShell(gc *.env*)",
+      "PowerShell(cat *.env*)",
+      "PowerShell(type *.env*)",
+      "PowerShell(Select-String *.env*)",
+      "PowerShell(sls *.env*)",
+      "PowerShell(Copy-Item *.env*)",
+      "PowerShell(Import-Csv *.env*)",
+      "PowerShell(Format-Hex *.env*)"
+    ]
+  }
+}
